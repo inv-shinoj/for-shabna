@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="720" viewBox="0 0 300 360">
+  <title>Me riding the black-and-white scooter at night, helmet on and talking, with you behind me peeking over my shoulder and laughing</title>
+  <style>
+    .ride { animation: rumble .16s ease-in-out infinite alternate; }
+    .talk { transform-origin: 180px 266px; animation: talk .42s ease-in-out infinite alternate; }
+    .laugh { transform-origin: 228px 138px; animation: laugh .5s ease-in-out infinite alternate; }
+    .ha { transform-box: fill-box; transform-origin: 0 100%; animation: ha 1.1s ease-out infinite; }
+    .glow { animation: glow 2.4s ease-in-out infinite alternate; }
+    .blink { transform-origin: 180px 216px; animation: blink 4.4s infinite; }
+    @keyframes rumble { to { transform: translateY(-1.3px); } }
+    @keyframes talk { to { transform: scaleY(.5); } }
+    @keyframes laugh { from { transform: rotate(-3deg); } to { transform: rotate(3deg) translateY(-1px); } }
+    @keyframes ha { 0% { opacity: 0; transform: scale(.5); } 30% { opacity: 1; } 100% { opacity: 0; transform: scale(1.25); } }
+    @keyframes glow { from { opacity: .7; } to { opacity: 1; } }
+    @keyframes blink { 0%, 92%, 100% { transform: scaleY(1); } 95% { transform: scaleY(.1); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <radialGradient id="hl"><stop offset="0" stop-color="#fffbe6"/><stop offset=".25" stop-color="#fff3c2" stop-opacity=".85"/><stop offset="1" stop-color="#ffe9a8" stop-opacity="0"/></radialGradient>
+    <!-- him, in his own 360 × 540 frame -->
+    <clipPath id="sf-face"><path d="M180 118C234 118 272 158 272 212C272 262 236 312 180 312C124 312 88 262 88 212C88 158 126 118 180 118Z"/></clipPath>
+    <clipPath id="sf-mouth"><path d="M154 262Q180 300 206 262Z"/></clipPath>
+    <clipPath id="sf-lids"><path d="M134 200H160V227Q147 219 134 227ZM202 200H228V227Q215 219 202 227Z"/></clipPath>
+    <!-- her, in the flying girl's frame -->
+    <clipPath id="sf-wface"><ellipse cx="262" cy="128" rx="53" ry="52"/></clipPath>
+    <clipPath id="sf-wmouth"><path d="M240 154Q262 190 284 154Z"/></clipPath>
+    <clipPath id="sf-scarf"><path clip-rule="evenodd" d="M264 48C304 48 332 78 332 116C332 150 328 178 322 196C316 214 304 228 290 234C270 242 240 242 222 236C206 230 196 214 194 194C190 166 192 132 198 104C206 70 232 48 264 48ZM211 128C211 160 233 179 262 179C291 179 313 160 313 128C313 98 292 80 262 80C232 80 211 98 211 128Z"/></clipPath>
+  </defs>
+
+  <ellipse cx="150" cy="352" rx="80" ry="8" fill="#1b1638" opacity=".3"/>
+
+  <g class="ride">
+    <!-- you, behind me on my left: your top and sash, and your bag strap -->
+    <path d="M192 250C190 206 194 170 206 158C214 150 238 148 248 158C258 170 262 206 258 250C246 258 204 258 192 250Z" fill="#fff3e7"/>
+    <path d="M236 152C250 160 260 184 258 250C254 252 250 254 244 255C247 206 245 172 236 152Z" fill="#f2d9c6" opacity=".7"/>
+    <path d="M192 200C210 205 236 205 258 199L258 211C236 217 210 217 192 212Z" fill="#f6a9c0"/>
+    <path d="M216 154L200 206" stroke="#b9a3e6" stroke-width="4" stroke-linecap="round"/>
+    <!-- your knee and foot, just outside mine -->
+    <path d="M218 248L230 292" stroke="#f2d9c6" stroke-width="16" stroke-linecap="round"/>
+    <ellipse cx="216" cy="242" rx="16" ry="19" fill="#fff3e7"/>
+    <ellipse cx="233" cy="301" rx="10" ry="6" fill="#f5cdb0"/>
+    <path d="M226 299q7-4 14 0" fill="none" stroke="#f6a9c0" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- your face, laughing, peeking over my shoulder -->
+    <g class="laugh"><g transform="translate(228 94) scale(.4) translate(-262 -128)">
+      <ellipse cx="262" cy="128" rx="53" ry="52" fill="#f5cdb0"/>
+      <g clip-path="url(#sf-wface)"><circle cx="314" cy="160" r="64" fill="#c4704f" opacity=".1"/></g>
+      <path d="M236 81C262 75 300 85 314 124C302 112 286 104 268 102C256 101 246 98 240 92C232 98 222 104 212 110C214 94 222 84 236 81Z" fill="#3b2723"/>
+      <path fill="#fff" fill-rule="evenodd" d="M264 48C304 48 332 78 332 116C332 150 328 178 322 196C316 214 304 228 290 234C270 242 240 242 222 236C206 230 196 214 194 194C190 166 192 132 198 104C206 70 232 48 264 48ZM211 128C211 160 233 179 262 179C291 179 313 160 313 128C313 98 292 80 262 80C232 80 211 98 211 128Z"/>
+      <g clip-path="url(#sf-scarf)">
+        <path d="M332 116C332 150 328 178 322 196C316 214 304 228 290 234C278 238 262 240 248 240C276 230 302 210 312 184C320 162 322 136 318 108C314 90 306 72 294 60C318 70 332 90 332 116Z" fill="#ece3f4"/>
+        <path d="M211 128C211 160 233 179 262 179C291 179 313 160 313 128C313 98 292 80 262 80C232 80 211 98 211 128Z" fill="none" stroke="#e6ddf0" stroke-width="7"/>
+        <path d="M226 220C242 230 264 232 284 226M324 150C322 178 312 202 294 220" fill="none" stroke="#e6ddf0" stroke-width="3" stroke-linecap="round"/>
+      </g>
+      <path d="M229 109q11-7 22-2M273 107q11-5 22 2" fill="none" stroke="#3b2723" stroke-width="3.6" stroke-linecap="round"/>
+      <!-- eyes squeezed shut with laughing -->
+      <path d="M232 135Q240 126 248 135M276 135Q284 126 292 135" fill="none" stroke="#2a1f2c" stroke-width="4" stroke-linecap="round"/>
+      <g fill="#fff" fill-opacity=".16" stroke="#3d2a2f" stroke-width="3.4">
+        <rect x="224" y="119" width="32" height="25" rx="7"/><rect x="268" y="119" width="32" height="25" rx="7"/>
+      </g>
+      <path d="M256 129q6-4 12 0M224 126l-11-3M300 126l11-3" fill="none" stroke="#3d2a2f" stroke-width="3.4" stroke-linecap="round"/>
+      <path d="M259 147q3 3 6 0" fill="none" stroke="#d99a7d" stroke-width="2.6" stroke-linecap="round"/>
+      <g fill="#f2949f" opacity=".5"><ellipse cx="226" cy="154" rx="11" ry="7"/><ellipse cx="298" cy="154" rx="11" ry="7"/></g>
+      <path d="M240 154Q262 190 284 154Z" fill="#8a3346"/>
+      <g clip-path="url(#sf-wmouth)"><rect x="236" y="152" width="52" height="8" fill="#fff"/><ellipse cx="262" cy="182" rx="13" ry="8" fill="#f08aa6"/></g>
+    </g></g>
+
+    <!-- my knees, either side of the scooter's front -->
+    <g fill="#5c6e97"><ellipse cx="113" cy="246" rx="15" ry="21"/><ellipse cx="187" cy="246" rx="15" ry="21"/></g>
+    <g fill="#fbfaf8"><ellipse cx="104" cy="306" rx="11" ry="7"/><ellipse cx="196" cy="306" rx="11" ry="7"/></g>
+
+    <!-- me: light blue tee -->
+    <rect x="142" y="134" width="16" height="30" fill="#b3774f"/>
+    <path d="M102 240C100 200 104 176 118 167C128 161 136 159 142 158Q150 167 158 158C164 159 172 161 182 167C196 176 200 200 198 240Z" fill="#b5d4ef"/>
+    <path d="M168 162C190 170 200 198 198 240H182C184 206 180 180 168 162Z" fill="#3a4f6b" opacity=".08"/>
+    <path d="M140 158Q150 168 160 158" fill="none" stroke="#8fb6dc" stroke-width="4.5" stroke-linecap="round"/>
+
+    <!-- my head: open-face helmet, talking -->
+    <g transform="translate(150 98) scale(.47) translate(-180 -215)">
+      <path d="M180 118C234 118 272 158 272 212C272 262 236 312 180 312C124 312 88 262 88 212C88 158 126 118 180 118Z" fill="#c68863"/>
+      <g clip-path="url(#sf-face)"><circle cx="236" cy="250" r="100" fill="#6b3420" opacity=".1"/></g>
+      <path d="M106 196C122 174 152 164 184 166C160 174 140 186 126 204Z" fill="#2a1e23"/>
+      <path d="M128 188C138 182 152 182 162 186M198 186C208 182 222 182 232 188" fill="none" stroke="#2a1e23" stroke-width="6.5" stroke-linecap="round"/>
+      <g class="blink"><g clip-path="url(#sf-lids)" fill="#1f1418">
+        <ellipse cx="147" cy="216" rx="9.2" ry="11.2"/><ellipse cx="215" cy="216" rx="9.2" ry="11.2"/>
+        <circle cx="150.2" cy="212" r="3.2" fill="#fff"/><circle cx="218.2" cy="212" r="3.2" fill="#fff"/>
+      </g></g>
+      <path d="M172 244Q180 251 188 244" fill="none" stroke="#94573a" stroke-width="3.2" stroke-linecap="round"/>
+      <g fill="#e46f7a" opacity=".3"><ellipse cx="117" cy="252" rx="15" ry="9"/><ellipse cx="243" cy="252" rx="15" ry="9"/></g>
+      <g class="talk">
+        <path d="M154 262Q180 300 206 262Z" fill="#7a2e3d"/>
+        <g clip-path="url(#sf-mouth)"><rect x="148" y="260" width="64" height="9" fill="#fff"/><ellipse cx="180" cy="288" rx="12" ry="7" fill="#ec8ba0"/></g>
+      </g>
+      <path d="M96 256C104 296 140 320 180 320C220 320 256 296 264 256" fill="none" stroke="#4a4058" stroke-width="4.5" stroke-linecap="round"/>
+      <path d="M64 232C60 140 112 70 180 70C248 70 300 140 296 232C295 246 292 256 288 264H266L264 214C262 178 226 154 180 154C134 154 98 178 96 214L94 264H72C68 256 65 246 64 232Z" fill="#fbf8fd"/>
+      <path d="M264 214C262 178 226 154 180 154C232 146 278 170 290 212C296 232 296 250 288 264H266Z" fill="#e9e3f0"/>
+      <path d="M92 196C104 168 138 150 180 150C222 150 256 168 268 196C252 176 220 162 180 162C140 162 108 176 92 196Z" fill="#e3dceb"/>
+      <path d="M172 150C170 118 172 90 178 72H190C190 90 190 118 190 150Z" fill="#8fb6dc"/>
+      <path d="M104 132C118 104 144 86 172 80" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+    </g>
+
+    <!-- my arms out to the handlebar -->
+    <path d="M114 172L94 192M186 172L206 192" stroke="#b5d4ef" stroke-width="24" stroke-linecap="round"/>
+    <path d="M94 192L78 204M206 192L222 204" stroke="#c68863" stroke-width="15" stroke-linecap="round"/>
+    <!-- your hand on my shoulder -->
+    <circle cx="198" cy="160" r="6.5" fill="#fff3e7"/>
+    <ellipse cx="190" cy="163" rx="7.5" ry="6.5" fill="#f5cdb0"/>
+
+    <!-- the scooter, from the front: mirrors, handlebar, white apron, black beak, the front tyre -->
+    <path d="M86 202L74 160M214 202L226 160" stroke="#34313b" stroke-width="3.5" stroke-linecap="round"/>
+    <g fill="#34313b"><circle cx="72" cy="152" r="12"/><circle cx="228" cy="152" r="12"/></g>
+    <g fill="#c7dcf2"><circle cx="72" cy="152" r="8.5"/><circle cx="228" cy="152" r="8.5"/></g>
+    <path d="M67 149l5-4M223 149l5-4" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M80 204H220" stroke="#34313b" stroke-width="6" stroke-linecap="round"/>
+    <g fill="#4b4656"><rect x="58" y="199" width="24" height="10" rx="5"/><rect x="218" y="199" width="24" height="10" rx="5"/></g>
+
+    <rect x="138" y="314" width="24" height="40" rx="12" fill="#2b2733"/>
+    <path d="M150 322V346" stroke="#4a4556" stroke-width="3" stroke-linecap="round"/>
+    <path d="M118 236C118 228 128 224 150 224C172 224 182 228 182 236L190 292C191 302 184 308 174 308H126C116 308 109 302 110 292Z" fill="#fbfaf8"/>
+    <path d="M150 224C172 224 182 228 182 236L190 292C191 302 184 308 174 308H150Z" fill="#e6e2ea" opacity=".7"/>
+    <path d="M122 296C130 272 140 256 150 248C160 256 170 272 178 296C170 282 160 270 150 264C140 270 130 282 122 296Z" fill="#34313b"/>
+    <path d="M128 304H172L164 318H136Z" fill="#34313b"/>
+    <path d="M132 320C134 310 142 306 150 306C158 306 166 310 168 320L162 322C160 316 156 314 150 314C144 314 140 316 138 322Z" fill="#2c2932"/>
+
+    <path d="M110 208C110 194 126 188 150 188C174 188 190 194 190 208C190 222 176 230 150 230C124 230 110 222 110 208Z" fill="#fbfaf8"/>
+    <path d="M110 208C110 222 124 230 150 230C176 230 190 222 190 208C182 216 168 220 150 220C132 220 118 216 110 208Z" fill="#34313b"/>
+    <g fill="#ffb057"><ellipse cx="120" cy="205" rx="6" ry="4"/><ellipse cx="180" cy="205" rx="6" ry="4"/></g>
+    <ellipse cx="150" cy="204" rx="16" ry="11" fill="#fff6cf" stroke="#34313b" stroke-width="2.5"/>
+    <ellipse cx="146" cy="201" rx="6" ry="3.5" fill="#fff"/>
+    <circle class="glow" cx="150" cy="204" r="42" fill="url(#hl)"/>
+
+    <!-- my hands on the grips -->
+    <g fill="#c68863"><ellipse cx="72" cy="204" rx="10" ry="9"/><ellipse cx="228" cy="204" rx="10" ry="9"/></g>
+    <path d="M68 200v8M74 199v9M232 200v8M226 199v9" stroke="#a46a48" stroke-width="1.6" stroke-linecap="round"/>
+
+    <!-- talk and laughter -->
+    <g stroke="#fff4cf" stroke-width="3.2" stroke-linecap="round">
+      <path class="ha" d="M256 74L266 64"/>
+      <path class="ha" style="animation-delay:-.35s" d="M260 88L273 85"/>
+      <path class="ha" style="animation-delay:-.7s" d="M248 64L252 52"/>
+      <path class="ha" style="animation-delay:-.2s" d="M92 100L80 94"/>
+      <path class="ha" style="animation-delay:-.55s" d="M90 114L77 116"/>
+    </g>
+  </g>
+</svg>

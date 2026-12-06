@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-54 -82 108 108">
+  <title>A burger</title>
+  <ellipse cx="0" cy="5" rx="40" ry="5" fill="#3a2b45" opacity=".12"/>
+  <path d="M-35 -9H35C35 -2 31 2 25 2H-25C-31 2 -35 -2 -35 -9Z" fill="#e9a75a"/>
+  <rect x="-37" y="-19" width="74" height="12" rx="6" fill="#8a5a44"/>
+  <path d="M-36 -20H36L30 -12L22 -17L12 -9L2 -16L-8 -10L-18 -16L-28 -11Z" fill="#ffd76a"/>
+  <path d="M-39 -22Q-34 -15 -28 -21Q-22 -15 -16 -21Q-10 -15 -4 -21Q2 -15 8 -21Q14 -15 20 -21Q26 -15 32 -21Q36 -16 39 -22L38 -25H-38Z" fill="#9fd18a"/>
+  <path d="M-35 -24C-35 -44 -19 -54 0 -54C19 -54 35 -44 35 -24Z" fill="#f2b56b"/>
+  <path d="M-22 -44C-16 -49 -8 -51 0 -51" fill="none" stroke="#f8cf96" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#fff3d6"><ellipse cx="-14" cy="-38" rx="2.6" ry="1.6" transform="rotate(-20 -14 -38)"/><ellipse cx="2" cy="-44" rx="2.6" ry="1.6"/><ellipse cx="15" cy="-36" rx="2.6" ry="1.6" transform="rotate(25 15 -36)"/><ellipse cx="-3" cy="-32" rx="2.6" ry="1.6" transform="rotate(10 -3 -32)"/><ellipse cx="24" cy="-28" rx="2.4" ry="1.5" transform="rotate(35 24 -28)"/></g>
+</svg>

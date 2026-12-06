@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1080" viewBox="0 0 360 540">
+  <title>Me (cartoon)</title>
+  <style>
+    .head { transform-origin: 180px 350px; animation: tilt 6s ease-in-out infinite alternate; }
+    .eyes { transform-origin: 180px 218px; animation: blink 5.2s infinite; }
+    .brows { animation: brows 7s ease-in-out 2s infinite; }
+    @keyframes tilt { from { transform: rotate(-1.4deg); } to { transform: rotate(1.4deg); } }
+    @keyframes blink { 0%, 92%, 100% { transform: scaleY(1); } 95% { transform: scaleY(.1); } }
+    @keyframes brows { 0%, 80%, 100% { transform: translateY(0); } 85%, 90% { transform: translateY(-4px); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <clipPath id="me-body"><path d="M30 540C30 414 84 352 150 348Q180 370 210 348C276 352 330 414 330 540Z"/></clipPath>
+    <clipPath id="me-face"><path d="M180 118C234 118 272 158 272 212C272 262 236 312 180 312C124 312 88 262 88 212C88 158 126 118 180 118Z"/></clipPath>
+    <clipPath id="me-mouth"><path d="M156 264Q180 296 204 264Z"/></clipPath>
+    <!-- smiling eyes: the lower lids curve up a little -->
+    <clipPath id="me-lids"><path d="M134 200H160V227Q147 219 134 227ZM202 200H228V227Q215 219 202 227Z"/></clipPath>
+  </defs>
+
+  <!-- neck -->
+  <path d="M156 280h48v84a24 24 0 0 1-48 0z" fill="#b3774f"/>
+
+  <!-- light blue crew-neck tee -->
+  <g clip-path="url(#me-body)">
+    <rect y="340" width="360" height="200" fill="#b5d4ef"/>
+    <path d="M180 360C268 352 330 414 330 540H250C250 460 228 378 180 368Z" fill="#3a4f6b" opacity=".08"/>
+  </g>
+  <path d="M150 348Q180 370 210 348" fill="none" stroke="#8fb6dc" stroke-width="9" stroke-linecap="round"/>
+
+  <g class="head">
+    <!-- ears -->
+    <g fill="#b3774f"><ellipse cx="90" cy="222" rx="15" ry="21"/><ellipse cx="270" cy="222" rx="15" ry="21"/></g>
+    <path d="M88 213q-6 9 0 19M272 213q6 9 0 19" fill="none" stroke="#94573a" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- round face, softly shaded on one side -->
+    <path d="M180 118C234 118 272 158 272 212C272 262 236 312 180 312C124 312 88 262 88 212C88 158 126 118 180 118Z" fill="#c68863"/>
+    <g clip-path="url(#me-face)"><circle cx="236" cy="250" r="100" fill="#6b3420" opacity=".1"/></g>
+
+    <!-- short black hair, swept up and to the side -->
+    <path d="M96 220C90 196 88 170 94 150C98 118 124 92 160 86C176 72 206 68 228 78C252 80 270 96 272 120C278 138 276 160 270 178C270 194 268 208 266 220H260C260 204 258 190 254 178C250 162 240 152 226 148C206 144 186 150 168 158C150 166 136 172 124 172C114 172 108 180 106 190C104 200 104 210 104 220Z" fill="#2a1e23"/>
+    <g fill="none" stroke="#45343b" stroke-width="4" stroke-linecap="round">
+      <path d="M130 118C148 100 176 92 204 94"/><path d="M150 148C170 130 200 120 232 122"/>
+    </g>
+
+    <g class="brows" fill="none" stroke="#2a1e23" stroke-width="6.5" stroke-linecap="round">
+      <path d="M128 192C138 186 152 186 162 190"/><path d="M198 190C208 186 222 186 232 192"/>
+    </g>
+    <g class="eyes"><g clip-path="url(#me-lids)" fill="#1f1418">
+      <ellipse cx="147" cy="216" rx="9.2" ry="11.2"/><ellipse cx="215" cy="216" rx="9.2" ry="11.2"/>
+      <circle cx="150.2" cy="212" r="3.2" fill="#fff"/><circle cx="218.2" cy="212" r="3.2" fill="#fff"/>
+    </g></g>
+    <path d="M172 244Q180 251 188 244" fill="none" stroke="#94573a" stroke-width="3.2" stroke-linecap="round"/>
+    <g fill="#e46f7a" opacity=".3"><ellipse cx="117" cy="252" rx="15" ry="9"/><ellipse cx="243" cy="252" rx="15" ry="9"/></g>
+
+    <!-- big smile -->
+    <path d="M156 264Q180 296 204 264Z" fill="#7a2e3d"/>
+    <g clip-path="url(#me-mouth)">
+      <rect x="150" y="262" width="60" height="8" fill="#fff"/>
+      <ellipse cx="180" cy="286" rx="11" ry="7" fill="#ec8ba0"/>
+    </g>
+  </g>
+</svg>

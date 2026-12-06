@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="652" height="642" viewBox="0 0 326 321">
+  <title>The birthday girl, flying (cartoon)</title>
+  <style>
+    .float { animation: float 3.6s ease-in-out infinite alternate; }
+    .bob { animation: bob .62s ease-in-out infinite alternate; }
+    .wn { transform-origin: 222px 210px; animation: flap-n .62s ease-in-out infinite alternate; }
+    .wf { transform-origin: 236px 202px; animation: flap-f .62s ease-in-out -.07s infinite alternate; }
+    .skirt { transform-origin: 228px 268px; animation: sway 1.24s ease-in-out infinite alternate; }
+    .feet { transform-origin: 130px 326px; animation: kick 1.5s ease-in-out infinite alternate; }
+    .ribbon { transform-origin: 198px 262px; animation: ribbon .78s ease-in-out infinite alternate; }
+    .wave { transform-origin: 317px 220px; animation: wave 5s ease-in-out 1s infinite; }
+    .eyes { transform-origin: 262px 131px; animation: blink 4.6s infinite; }
+    .sp { transform-box: fill-box; transform-origin: center; animation: twinkle 2.4s ease-in-out infinite; }
+    @keyframes float { from { transform: translateY(-5px); } to { transform: translateY(5px); } }
+    @keyframes bob { from { transform: translateY(3px); } to { transform: translateY(-3px); } }
+    @keyframes flap-n { from { transform: rotate(12deg); } to { transform: rotate(-30deg); } }
+    @keyframes flap-f { from { transform: rotate(16deg); } to { transform: rotate(-20deg); } }
+    @keyframes sway { from { transform: rotate(-2.5deg); } to { transform: rotate(2.5deg); } }
+    @keyframes kick { from { transform: rotate(-9deg); } to { transform: rotate(7deg); } }
+    @keyframes ribbon { from { transform: rotate(-12deg); } to { transform: rotate(9deg); } }
+    @keyframes wave { 0%, 60%, 100% { transform: rotate(0); } 66% { transform: rotate(-18deg); } 72% { transform: rotate(10deg); } 78% { transform: rotate(-16deg); } 84% { transform: rotate(8deg); } 90% { transform: rotate(0); } }
+    @keyframes blink { 0%, 91%, 100% { transform: scaleY(1); } 94% { transform: scaleY(.1); } }
+    @keyframes twinkle { 0%, 100% { opacity: .3; transform: scale(.55); } 50% { opacity: 1; transform: scale(1); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <linearGradient id="tip-l" x1="0" x2="1"><stop offset="0" stop-color="#fff"/><stop offset=".58" stop-color="#fff"/><stop offset="1" stop-color="#d9c8f7"/></linearGradient>
+    <linearGradient id="tip-b" x1="0" x2="1"><stop offset="0" stop-color="#fff"/><stop offset=".58" stop-color="#fff"/><stop offset="1" stop-color="#f9c4d6"/></linearGradient>
+    <filter id="shade" x="-10%" y="-10%" width="120%" height="120%"><feFlood flood-color="#7c6a9c" flood-opacity=".18"/><feComposite in2="SourceAlpha" operator="in"/></filter>
+    <clipPath id="face-clip"><ellipse cx="262" cy="128" rx="53" ry="52"/></clipPath>
+    <clipPath id="mouth-clip"><path d="M239 156Q262 185 285 156Z"/></clipPath>
+    <!-- the scarf: its outline, with the opening for her face -->
+    <clipPath id="scarf-clip"><path clip-rule="evenodd" d="M264 48C304 48 332 78 332 116C332 150 328 178 322 196C316 214 304 228 290 234C270 242 240 242 222 236C206 230 196 214 194 194C190 166 192 132 198 104C206 70 232 48 264 48ZM211 128C211 160 233 179 262 179C291 179 313 160 313 128C313 98 292 80 262 80C232 80 211 98 211 128Z"/></clipPath>
+    <!-- one wing, drawn from its shoulder joint at 0,0: long flight feathers, then shorter ones over them -->
+    <g id="wing" stroke="#e7ddf1" stroke-width="1.6">
+      <ellipse cx="68" rx="54" ry="13" transform="rotate(-160)" fill="url(#tip-b)"/>
+      <ellipse cx="77" rx="63" ry="14" transform="rotate(-144)" fill="url(#tip-l)"/>
+      <ellipse cx="82" rx="68" ry="14.5" transform="rotate(-128)" fill="url(#tip-b)"/>
+      <ellipse cx="80" rx="66" ry="14" transform="rotate(-112)" fill="url(#tip-l)"/>
+      <ellipse cx="72" rx="58" ry="13" transform="rotate(-96)" fill="url(#tip-b)"/>
+      <g fill="#f7f2fd">
+        <ellipse cx="42" rx="34" ry="15" transform="rotate(-158)"/>
+        <ellipse cx="43" rx="35" ry="15" transform="rotate(-140)"/>
+        <ellipse cx="43" rx="35" ry="15" transform="rotate(-122)"/>
+        <ellipse cx="41" rx="33" ry="14" transform="rotate(-104)"/>
+      </g>
+      <ellipse cx="20" rx="30" ry="21" transform="rotate(-128)" fill="#fff"/>
+    </g>
+  </defs>
+  <g transform="translate(-42 -36)">
+
+  <g fill="#ffe39e">
+    <path class="sp" d="M112 62Q112 70 120 70Q112 70 112 78Q112 70 104 70Q112 70 112 62Z"/>
+    <path class="sp" style="animation-delay:-1.2s" d="M82 236Q82 246 92 246Q82 246 82 256Q82 246 72 246Q82 246 82 236Z"/>
+  </g>
+
+  <g class="float"><g class="bob">
+    <!-- far wing, behind everything -->
+    <g class="wf">
+      <use href="#wing" transform="translate(236 202) rotate(14) scale(.88)"/>
+      <use href="#wing" transform="translate(236 202) rotate(14) scale(.88)" filter="url(#shade)"/>
+    </g>
+
+    <!-- long skirt flowing back in the wind, her shoes peeking out -->
+    <g class="skirt">
+      <g class="feet">
+        <ellipse cx="116" cy="328" rx="12" ry="7" transform="rotate(24 116 328)" fill="#f4a3bb"/>
+        <ellipse cx="148" cy="340" rx="12" ry="7" transform="rotate(14 148 340)" fill="#ee93ae"/>
+      </g>
+      <path d="M204 262C170 262 128 270 96 288C102 298 100 308 108 314C114 324 126 328 136 327C146 336 162 340 182 335C216 318 242 298 252 272Z" fill="#fff3e7"/>
+      <path d="M182 335C216 318 242 298 252 272L244 270C234 294 210 314 176 328C168 331 160 333 152 333C162 338 172 338 182 335Z" fill="#f2d9c6" opacity=".8"/>
+      <g fill="none" stroke="#efd6c3" stroke-width="3" stroke-linecap="round">
+        <path d="M228 274C206 292 180 310 152 324"/>
+        <path d="M214 268C188 280 156 296 126 312"/>
+      </g>
+    </g>
+
+    <!-- bodice and the pink sash with its bow -->
+    <path d="M228 214C252 206 284 212 296 228C302 240 292 256 270 266L248 274C230 280 210 274 204 262C198 246 208 222 228 214Z" fill="#fff3e7"/>
+    <path d="M296 228C302 240 292 256 270 266L252 272C270 260 284 246 286 232C287 226 286 220 284 216C290 218 294 222 296 228Z" fill="#f2d9c6" opacity=".8"/>
+    <path d="M202 252C222 260 246 264 270 261L268 275C244 280 220 276 200 266Z" fill="#f6a9c0"/>
+    <g class="ribbon" fill="#f6a9c0">
+      <path d="M198 260C186 258 172 252 158 246C164 256 164 262 160 270C174 268 186 266 198 264Z"/>
+      <path d="M198 264C188 270 176 278 166 288C176 288 182 292 186 298C192 288 196 278 200 268Z"/>
+    </g>
+    <ellipse cx="190" cy="251" rx="10" ry="6" transform="rotate(-30 190 251)" fill="#f39bb5"/>
+    <ellipse cx="189" cy="268" rx="10" ry="6" transform="rotate(30 189 268)" fill="#f39bb5"/>
+    <circle cx="199" cy="260" r="5.5" fill="#ee8fab"/>
+
+    <!-- near wing -->
+    <g class="wn"><use href="#wing" transform="translate(222 210)"/></g>
+
+    <!-- face, hair, then the scarf framing them -->
+    <ellipse cx="262" cy="128" rx="53" ry="52" fill="#f5cdb0"/>
+    <g clip-path="url(#face-clip)"><circle cx="314" cy="160" r="64" fill="#c4704f" opacity=".1"/></g>
+    <path d="M236 81C262 75 300 85 314 124C302 112 286 104 268 102C256 101 246 98 240 92C232 98 222 104 212 110C214 94 222 84 236 81Z" fill="#3b2723"/>
+    <path d="M249 87C270 87 291 96 305 111M226 92C221 96 217 100 214 104" fill="none" stroke="#6b4a40" stroke-width="2" stroke-linecap="round"/>
+    <path fill="#fff" fill-rule="evenodd" d="M264 48C304 48 332 78 332 116C332 150 328 178 322 196C316 214 304 228 290 234C270 242 240 242 222 236C206 230 196 214 194 194C190 166 192 132 198 104C206 70 232 48 264 48ZM211 128C211 160 233 179 262 179C291 179 313 160 313 128C313 98 292 80 262 80C232 80 211 98 211 128Z"/>
+    <g clip-path="url(#scarf-clip)">
+      <path d="M332 116C332 150 328 178 322 196C316 214 304 228 290 234C278 238 262 240 248 240C276 230 302 210 312 184C320 162 322 136 318 108C314 90 306 72 294 60C318 70 332 90 332 116Z" fill="#ece3f4"/>
+      <path d="M198 112C194 140 192 170 196 196C199 216 208 230 222 236L229 231C216 223 208 210 206 192C203 168 202 140 202 112Z" fill="#ece3f4"/>
+      <path d="M211 128C211 160 233 179 262 179C291 179 313 160 313 128C313 98 292 80 262 80C232 80 211 98 211 128Z" fill="none" stroke="#e6ddf0" stroke-width="7"/>
+      <g fill="none" stroke="#e6ddf0" stroke-width="3" stroke-linecap="round">
+        <path d="M226 220C242 230 264 232 284 226"/>
+        <path d="M204 186C206 206 214 220 228 230"/>
+        <path d="M324 150C322 178 312 202 294 220"/>
+      </g>
+    </g>
+    <g fill="none" stroke="#3b2723" stroke-width="3.6" stroke-linecap="round">
+      <path d="M229 113q11-6 22-1"/><path d="M273 112q11-5 22 1"/>
+    </g>
+    <g class="eyes" fill="#2a1f2c">
+      <ellipse cx="240" cy="132" rx="6" ry="7.5"/><ellipse cx="284" cy="132" rx="6" ry="7.5"/>
+      <circle cx="242.3" cy="129.2" r="2.1" fill="#fff"/><circle cx="286.3" cy="129.2" r="2.1" fill="#fff"/>
+      <path d="M232 136Q240 131 248 136V142H232ZM276 136Q284 131 292 136V142H276Z" fill="#f5cdb0"/>
+    </g>
+    <g fill="#fff" fill-opacity=".16" stroke="#3d2a2f" stroke-width="3.4">
+      <rect x="224" y="119" width="32" height="25" rx="7"/><rect x="268" y="119" width="32" height="25" rx="7"/>
+    </g>
+    <path d="M256 129q6-4 12 0M224 126l-11-3M300 126l11-3" fill="none" stroke="#3d2a2f" stroke-width="3.4" stroke-linecap="round"/>
+    <path d="M230 138l9-12M274 138l9-12" stroke="#fff" stroke-opacity=".55" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M259 147q3 3 6 0" fill="none" stroke="#d99a7d" stroke-width="2.6" stroke-linecap="round"/>
+    <ellipse cx="226" cy="154" rx="11" ry="7" fill="#f2949f" opacity=".45"/>
+    <ellipse cx="298" cy="154" rx="11" ry="7" fill="#f2949f" opacity=".45"/>
+    <path d="M239 156Q262 185 285 156Z" fill="#8a3346"/>
+    <g clip-path="url(#mouth-clip)">
+      <rect x="236" y="154" width="52" height="7.5" fill="#fff"/>
+      <ellipse cx="262" cy="178" rx="12" ry="7.5" fill="#f08aa6"/>
+    </g>
+
+    <!-- waving arm in a puff sleeve -->
+    <path d="M294 232C306 232 314 228 317 220" fill="none" stroke="#fff3e7" stroke-width="16" stroke-linecap="round"/>
+    <g class="wave">
+      <path d="M317 220C320 208 322 198 324 190" fill="none" stroke="#fff3e7" stroke-width="15" stroke-linecap="round"/>
+      <ellipse cx="316" cy="184" rx="4" ry="6.5" transform="rotate(-30 316 184)" fill="#f5cdb0"/>
+      <ellipse cx="325" cy="180" rx="9.5" ry="11" fill="#f5cdb0"/>
+    </g>
+    <circle cx="292" cy="230" r="17" fill="#fff3e7"/>
+    <path d="M278 238C286 245 298 245 306 238" fill="none" stroke="#efd6c3" stroke-width="3" stroke-linecap="round"/>
+  </g></g>
+
+  <g fill="#fff">
+    <path class="sp" style="animation-delay:-.6s" d="M356 102Q356 110 364 110Q356 110 356 118Q356 110 348 110Q356 110 356 102Z"/>
+    <path class="sp" style="animation-delay:-1.8s" d="M344 262Q344 272 354 272Q344 272 344 282Q344 272 334 272Q344 272 344 262Z" fill="#f7b6c8"/>
+  </g>
+  </g>
+</svg>

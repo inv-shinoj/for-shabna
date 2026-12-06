@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-240 -376 480 480">
+  <title>The black-and-white scooter</title>
+  <ellipse cx="0" cy="2" rx="170" ry="11" fill="#3a2b45" opacity=".14"/>
+  <g transform="scale(-1 1)">
+    <circle cx="112" cy="-40" r="40" fill="#2f2c35"/>
+    <circle cx="112" cy="-40" r="27" fill="#423e4b"/>
+    <g stroke="#56515f" stroke-width="6" stroke-linecap="round">
+      <path d="M112 -47V-64"/><path d="M112 -47V-64" transform="rotate(72 112 -40)"/><path d="M112 -47V-64" transform="rotate(144 112 -40)"/><path d="M112 -47V-64" transform="rotate(216 112 -40)"/><path d="M112 -47V-64" transform="rotate(288 112 -40)"/>
+    </g>
+    <circle cx="112" cy="-40" r="27" fill="none" stroke="#716c7c" stroke-width="2.5"/>
+    <circle cx="-118" cy="-40" r="40" fill="#2f2c35"/>
+    <circle cx="-118" cy="-40" r="27" fill="#423e4b"/>
+    <g stroke="#56515f" stroke-width="6" stroke-linecap="round">
+      <path d="M-118 -47V-64" transform="rotate(20 -118 -40)"/><path d="M-118 -47V-64" transform="rotate(92 -118 -40)"/><path d="M-118 -47V-64" transform="rotate(164 -118 -40)"/><path d="M-118 -47V-64" transform="rotate(236 -118 -40)"/><path d="M-118 -47V-64" transform="rotate(308 -118 -40)"/>
+    </g>
+    <circle cx="-118" cy="-40" r="27" fill="none" stroke="#716c7c" stroke-width="2.5"/>
+    <circle cx="-118" cy="-40" r="7.5" fill="#d4cfdb"/>
+    <path d="M126 -56L140 -104" stroke="#55505f" stroke-width="8" stroke-linecap="round"/>
+    <path d="M148 -104C166 -96 178 -82 178 -62L168 -62C166 -78 158 -90 144 -96Z" fill="#34313b"/>
+    <rect x="160" y="-82" width="22" height="15" rx="2" fill="#fbfaf8"/>
+    <path d="M-14 -66C-28 -80 -38 -104 -40 -130L150 -138L178 -126L172 -110C152 -100 132 -92 110 -90C80 -88 50 -84 30 -80C14 -76 0 -71 -14 -66Z" fill="#34313b"/>
+    <path d="M-40 -130L150 -138L178 -126L172 -111C122 -105 62 -103 -30 -103C-36 -111 -39 -120 -40 -130Z" fill="#fbfaf8"/>
+    <path d="M150 -138L178 -126L172 -111C156 -109 140 -108 124 -107C144 -114 158 -124 150 -138Z" fill="#e6e2ea"/>
+    <path d="M-24 -108C30 -111 100 -115 170 -118L164 -111C102 -108 40 -105 -20 -103Z" fill="#34313b"/>
+    <path d="M40 -125C84 -128 122 -129 152 -131L147 -125C116 -124 84 -122 46 -120Z" fill="#34313b"/>
+    <path d="M2 -86C30 -94 92 -80 124 -60C136 -52 132 -28 112 -26C84 -28 34 -44 8 -58C-6 -66 -8 -80 2 -86Z" fill="#3a3743"/>
+    <path d="M14 -80C40 -84 90 -72 116 -56" fill="none" stroke="#57535f" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="112" cy="-40" r="9" fill="#55505f"/>
+    <path d="M-92 -66H-12L-10 -58H-94Z" fill="#34313b"/>
+    <path d="M-94 -58H-10C0 -58 10 -62 16 -70L20 -58C10 -50 -20 -48 -60 -48C-80 -48 -92 -52 -94 -58Z" fill="#2c2932"/>
+    <path d="M-118 -40L-128 -90" stroke="#4c4856" stroke-width="9" stroke-linecap="round"/>
+    <path d="M-110 -206L-98 -206C-92 -170 -86 -120 -78 -66L-92 -66C-98 -110 -104 -160 -110 -206Z" fill="#34313b"/>
+    <path d="M-176 -98C-182 -130 -178 -168 -166 -196L-156 -204L-110 -206C-108 -180 -104 -150 -96 -126L-98 -120Z" fill="#fbfaf8"/>
+    <path d="M-110 -206C-108 -180 -104 -150 -96 -126L-98 -120L-114 -118C-118 -146 -122 -176 -124 -204Z" fill="#e6e2ea"/>
+    <path d="M-176 -96C-172 -112 -160 -122 -140 -124L-98 -124C-92 -112 -88 -98 -86 -84L-94 -82C-100 -94 -110 -100 -122 -100C-140 -100 -156 -94 -166 -84Z" fill="#34313b"/>
+    <path d="M-178 -116C-160 -120 -130 -124 -100 -132L-98 -124C-128 -114 -158 -108 -177 -104Z" fill="#34313b"/>
+    <path d="M-180 -162C-186 -152 -186 -138 -180 -128L-174 -132C-178 -140 -178 -150 -174 -156Z" fill="#e9f4fb" stroke="#c7d6e2" stroke-width="2"/>
+    <path d="M-170 -188L-158 -192L-160 -182L-170 -180Z" fill="#f7b26b"/>
+    <path d="M-128 -216L-138 -250" stroke="#34313b" stroke-width="4" stroke-linecap="round"/>
+    <path d="M-154 -262C-150 -270 -128 -272 -122 -262C-120 -254 -128 -248 -140 -248C-150 -248 -156 -254 -154 -262Z" fill="#34313b"/>
+    <path d="M-148 -262C-144 -266 -134 -267 -130 -263" stroke="#5b5766" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <path d="M-164 -204C-160 -214 -146 -218 -126 -218L-104 -216C-96 -214 -94 -208 -98 -204L-160 -200Z" fill="#34313b"/>
+    <rect x="-176" y="-213" width="24" height="12" rx="5" fill="#34313b"/>
+    <path d="M-170 -213V-201M-164 -213V-201M-158 -213V-201" stroke="#f1e4c6" stroke-width="2.6"/>
+    <path d="M-50 -130C-52 -138 -46 -144 -36 -145L40 -146C70 -147 100 -152 132 -156C146 -157 154 -152 152 -144L150 -136L-44 -128Z" fill="#34313b"/>
+    <path d="M-40 -142L40 -143C70 -144 100 -149 132 -153" fill="none" stroke="#4c4856" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M120 -150C136 -152 152 -150 164 -140L170 -132" fill="none" stroke="#34313b" stroke-width="6" stroke-linecap="round"/>
+    <path d="M166 -132L179 -126L175 -116L162 -118Z" fill="#f08f8f"/>
+  </g>
+</svg>

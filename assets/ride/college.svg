@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="400" viewBox="0 0 240 200">
+  <title>A college at night, lit up for a tech festival: a brick block with glowing arched windows, a white portico with columns and a pediment, a banner with a gear and a lightning bolt hung across the columns, bunting under the roof and two searchlights sweeping the sky</title>
+  <style>
+    .sweep { transform-box: fill-box; transform-origin: 50% 100%; animation: sweep 5s ease-in-out infinite alternate; }
+    .flags path { transform-box: fill-box; transform-origin: 50% 0; animation: flutter 2.6s ease-in-out infinite alternate; }
+    .flags path:nth-child(even) { animation-delay: -1.3s; }
+    @keyframes sweep { from { transform: rotate(-14deg); } to { transform: rotate(14deg); } }
+    @keyframes flutter { from { transform: skewX(-8deg); } to { transform: skewX(8deg); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <radialGradient id="glow"><stop offset="0" stop-color="#ffe9b0" stop-opacity=".55"/><stop offset="1" stop-color="#ffe9b0" stop-opacity="0"/></radialGradient>
+    <linearGradient id="ray" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#fffbe6" stop-opacity=".55"/><stop offset="1" stop-color="#fffbe6" stop-opacity="0"/></linearGradient>
+  </defs>
+
+  <ellipse cx="120" cy="132" rx="120" ry="68" fill="url(#glow)"/>
+  <ellipse cx="120" cy="190" rx="104" ry="7" fill="#1b1638" opacity=".3"/>
+
+  <!-- two searchlights on the roof, leaning outwards: each lamp tilts with its beam, hinged out of sight behind the cornice -->
+  <g transform="rotate(-8 46 76)">
+    <g class="sweep">
+      <path d="M43 63L31 8H61L49 63Z" fill="url(#ray)"/>
+      <rect x="41" y="64" width="10" height="12" rx="2.5" fill="#5c4560"/>
+      <rect x="42" y="62.4" width="8" height="2.4" rx="1.2" fill="#fffbe6"/>
+    </g>
+  </g>
+  <g transform="rotate(8 194 76)">
+    <g class="sweep" style="animation-delay:-2.5s">
+      <path d="M191 63L179 8H209L197 63Z" fill="url(#ray)"/>
+      <rect x="189" y="64" width="10" height="12" rx="2.5" fill="#5c4560"/>
+      <rect x="190" y="62.4" width="8" height="2.4" rx="1.2" fill="#fffbe6"/>
+    </g>
+  </g>
+
+  <!-- the main block -->
+  <rect x="24" y="80" width="192" height="106" fill="#1b1638" opacity=".2" transform="translate(5 4)"/>
+  <rect x="24" y="80" width="192" height="106" fill="#b4868a"/>
+  <rect x="24" y="176" width="192" height="10" fill="#946a76"/>
+  <rect x="20" y="73" width="200" height="9" fill="#ecdccf"/>
+
+  <!-- arched windows in the two wings, all lit -->
+  <g fill="#ffd98a">
+    <path d="M34 120V104a7 7 0 0 1 14 0V120Z"/><path d="M56 120V104a7 7 0 0 1 14 0V120Z"/>
+    <path d="M34 160V144a7 7 0 0 1 14 0V160Z"/><path d="M56 160V144a7 7 0 0 1 14 0V160Z"/>
+    <path d="M170 120V104a7 7 0 0 1 14 0V120Z"/><path d="M192 120V104a7 7 0 0 1 14 0V120Z"/>
+    <path d="M170 160V144a7 7 0 0 1 14 0V160Z"/><path d="M192 160V144a7 7 0 0 1 14 0V160Z"/>
+  </g>
+  <path d="M41 97V120M63 97V120M41 137V160M63 137V160M177 97V120M199 97V120M177 137V160M199 137V160" stroke="#946a76" stroke-width="1.6"/>
+  <g fill="#ecdccf"><rect x="32" y="120" width="18" height="3"/><rect x="54" y="120" width="18" height="3"/><rect x="32" y="160" width="18" height="3"/><rect x="54" y="160" width="18" height="3"/><rect x="168" y="120" width="18" height="3"/><rect x="190" y="120" width="18" height="3"/><rect x="168" y="160" width="18" height="3"/><rect x="190" y="160" width="18" height="3"/></g>
+
+  <!-- the portico: pediment with a round window, columns, the open door and steps -->
+  <rect x="84" y="82" width="72" height="94" fill="#9d727c"/>
+  <rect x="104" y="128" width="32" height="48" rx="2" fill="#ffe7a8"/>
+  <path d="M120 128V176" stroke="#d9b06a" stroke-width="1.6"/>
+  <path d="M80 75L120 42L160 75Z" fill="#ecdccf"/>
+  <path d="M92 71L120 49L148 71Z" fill="#d8c3b5"/>
+  <circle cx="120" cy="61.3" r="6" fill="#ffd98a" stroke="#ecdccf" stroke-width="2"/>
+  <g fill="#f6ece3"><rect x="88" y="82" width="8" height="94"/><rect x="100" y="82" width="6" height="94"/><rect x="134" y="82" width="6" height="94"/><rect x="144" y="82" width="8" height="94"/></g>
+  <g fill="#d8c3b5"><rect x="94" y="82" width="2" height="94"/><rect x="104" y="82" width="2" height="94"/><rect x="138" y="82" width="2" height="94"/><rect x="150" y="82" width="2" height="94"/></g>
+  <rect x="80" y="176" width="80" height="5" fill="#ecdccf"/>
+  <rect x="74" y="181" width="92" height="5" fill="#d8c3b5"/>
+
+  <!-- the festival banner, hung from column to column: a gear and a lightning bolt -->
+  <path d="M88 98H152V118Q120 124 88 118Z" fill="#fff1c4"/>
+  <path d="M88 98H152V101H88Z" fill="#f6c86a"/>
+  <g transform="translate(107 110.7)" fill="#a77fc4">
+    <path d="M-1.5-7.5h3v15h-3zM-7.5-1.5h15v3h-15z"/>
+    <path d="M-1.5-7.5h3v15h-3zM-7.5-1.5h15v3h-15z" transform="rotate(45)"/>
+    <circle r="5"/>
+    <circle r="2" fill="#fff1c4"/>
+  </g>
+  <path d="M136.1 103L129.6 111.6H134.2L131.8 118.4L140.1 108.6H135.4L138.6 103Z" fill="#ef7fa2"/>
+
+  <!-- bunting under the cornice, tied to the outer columns; the flags hang clear of the windows -->
+  <g class="flags">
+    <path d="M27.8 83L36.2 84.5L32 91.8Z" fill="#f7a3bc"/><path d="M42.3 85.2L50.7 85.9L46.5 93.6Z" fill="#ffd36e"/><path d="M56.8 86.1L65.2 85.9L61 94.1Z" fill="#8fd8b5"/><path d="M71.3 85.5L79.7 84.6L75.5 93.1Z" fill="#bba6ee"/>
+    <path d="M160.3 84.6L168.7 85.5L164.5 93.1Z" fill="#bba6ee"/><path d="M174.8 85.9L183.2 86.1L179 94.1Z" fill="#f7a3bc"/><path d="M189.3 85.9L197.7 85.2L193.5 93.6Z" fill="#ffd36e"/><path d="M203.8 84.5L212.2 83L208 91.8Z" fill="#8fd8b5"/>
+  </g>
+  <path d="M24.5 82.3Q56 89.4 88 83.2M152 83.2Q184 89.4 215.5 82.3" fill="none" stroke="#5c4560" stroke-width="1.2"/>
+</svg>

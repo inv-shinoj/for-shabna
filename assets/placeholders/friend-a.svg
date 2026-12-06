@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1080" viewBox="0 0 360 540">
+  <title>Sample cut-out character (swap in your own)</title>
+  <defs>
+    <clipPath id="body"><path d="M34 540C34 428 92 374 180 374C268 374 326 428 326 540Z"/></clipPath>
+    <clipPath id="head"><circle cx="180" cy="222" r="98"/></clipPath>
+  </defs>
+  <path d="M152 300h56v86a28 28 0 0 1-56 0z" fill="#e8ad8c"/>
+  <g clip-path="url(#body)">
+    <rect y="360" width="360" height="180" fill="#ffe3a3"/>
+    <g fill="#f6a5b9"><rect y="436" width="360" height="20"/><rect y="478" width="360" height="20"/><rect y="520" width="360" height="20"/></g>
+    <path d="M180 374C268 374 326 428 326 540H246C246 470 226 402 180 392Z" fill="#3a2b45" opacity=".08"/>
+  </g>
+  <path d="M136 382Q180 420 224 382" fill="none" stroke="#f6a5b9" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="84" cy="236" r="20" fill="#f3bf9f"/>
+  <circle cx="276" cy="236" r="20" fill="#e8ad8c"/>
+  <circle cx="180" cy="222" r="98" fill="#f6c8a9"/>
+  <g clip-path="url(#head)"><circle cx="236" cy="262" r="104" fill="#a8583c" opacity=".1"/></g>
+  <g fill="#4a3346">
+    <path d="M80 236C66 150 118 104 184 104C252 104 296 150 282 226C272 198 254 178 230 168C206 188 162 192 132 176C112 190 96 208 88 238Z"/>
+    <circle cx="116" cy="140" r="34"/><circle cx="156" cy="112" r="34"/><circle cx="204" cy="108" r="34"/><circle cx="246" cy="132" r="34"/>
+  </g>
+  <path d="M150 104q18-12 40-6" fill="none" stroke="#fff" stroke-opacity=".2" stroke-width="7" stroke-linecap="round"/>
+  <g fill="none" stroke="#3a2b45" stroke-width="6" stroke-linecap="round">
+    <path d="M136 242Q148 230 160 242"/><path d="M200 242Q212 230 224 242"/>
+    <path d="M160 278Q180 298 200 278"/>
+  </g>
+  <g fill="none" stroke="#3a2b45" stroke-width="5"><circle cx="148" cy="238" r="27"/><circle cx="212" cy="238" r="27"/><path d="M175 236Q180 230 185 236"/></g>
+  <ellipse cx="120" cy="274" rx="15" ry="9" fill="#f08fa8" opacity=".55"/>
+  <ellipse cx="240" cy="274" rx="15" ry="9" fill="#f08fa8" opacity=".55"/>
+</svg>

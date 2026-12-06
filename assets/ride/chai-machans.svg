@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="400" viewBox="0 0 240 200">
+  <title>A small roadside tea stall at night: a blue wooden stall under a tin roof, lit by one tube light, with a steaming kettle, jars of snacks and glasses of tea on the counter, bananas and strips of sachets hanging in front, and a bench with two steaming glasses of tea</title>
+  <style>
+    .steam { animation: steam 2.4s ease-in-out infinite; }
+    .tube { animation: flick 4s steps(1) infinite; }
+    @keyframes steam { 0% { opacity: 0; transform: translateY(4px); } 40% { opacity: .9; } 100% { opacity: 0; transform: translateY(-8px); } }
+    @keyframes flick { 90% { opacity: .8; } 92% { opacity: 1; } 95% { opacity: .86; } 97% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <radialGradient id="glow"><stop offset="0" stop-color="#ffe9b0" stop-opacity=".55"/><stop offset="1" stop-color="#ffe9b0" stop-opacity="0"/></radialGradient>
+    <radialGradient id="tube"><stop offset="0" stop-color="#fff" stop-opacity=".8"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  </defs>
+
+  <ellipse cx="137" cy="126" rx="97" ry="70" fill="url(#glow)"/>
+  <ellipse cx="118" cy="190" rx="111" ry="7" fill="#1b1638" opacity=".3"/>
+
+  <!-- the stall: paper shadow, blue plank walls, the lit opening with a shelf at the back -->
+  <rect x="68" y="88" width="146" height="98" fill="#1b1638" opacity=".2" transform="translate(5 4)"/>
+  <rect x="68" y="88" width="146" height="98" fill="#5b86b0"/>
+  <path d="M77 98V142M86 98V142M196 98V142M205 98V142" stroke="#4d769f" stroke-width="1.4"/>
+  <rect x="94" y="98" width="93" height="44" fill="#ffd98a"/>
+  <g fill="#c99a5c" opacity=".5"><rect x="139" y="111" width="48" height="2"/><rect x="143" y="103" width="8" height="8" rx="1"/><rect x="155" y="101" width="6" height="10" rx="1"/><rect x="167" y="104" width="11" height="7" rx="1"/></g>
+  <rect x="68" y="88" width="146" height="10" fill="#35587c"/>
+
+  <!-- the tube light under the roof edge -->
+  <path d="M108 94.8H174" stroke="#aebdcd" stroke-width="4.6"/>
+  <g class="tube">
+    <ellipse cx="141" cy="96" rx="48" ry="15" fill="url(#tube)"/>
+    <rect x="111" y="93" width="60" height="3.6" rx="1.8" fill="#fff"/>
+  </g>
+
+  <!-- the counter: front panel and pale top -->
+  <rect x="68" y="146" width="146" height="40" fill="#3f6a92"/>
+  <rect x="68" y="177" width="146" height="9" fill="#375f85"/>
+  <path d="M83 148V186M97 148V186M112 148V186M126 148V186M141 148V186M156 148V186M170 148V186M185 148V186M199 148V186" stroke="#325a7f" stroke-width="1.4"/>
+  <rect x="68" y="147" width="146" height="3" fill="#2f5275" opacity=".6"/>
+  <rect x="64" y="142" width="154" height="5" rx="1" fill="#f3ead9"/>
+
+  <!-- the big steel kettle -->
+  <g transform="translate(120.5 142) scale(1.1)">
+    <path d="M-8.5-16Q0-33 8.5-16" fill="none" stroke="#56677d" stroke-width="2.4"/>
+    <path d="M-11-3.5Q-16.5-6.5-21-14.5L-18-17Q-14.5-11.5-9.5-10.5Z" fill="#a3b4c7"/>
+    <path d="M-12.5 0Q-15.5-10-9-17H9Q15.5-10 12.5 0Z" fill="#c1cedc"/>
+    <path d="M-9-17Q0-23 9-17Z" fill="#d9e3ec"/>
+    <circle cy="-21.4" r="1.9" fill="#56677d"/>
+    <path d="M-7.5-13.5Q-9.8-8-8.6-3.5" fill="none" stroke="#f4f8fb" stroke-width="2.2" stroke-linecap="round"/>
+    <rect x="-12" y="-2.2" width="24" height="2.2" fill="#98aabd"/>
+  </g>
+
+  <!-- three glass jars of snacks with round lids -->
+  <g fill="#f4fafc" opacity=".72"><rect x="139" y="122.5" width="13" height="19.5" rx="3.5"/><rect x="154.5" y="122.5" width="13" height="19.5" rx="3.5"/><rect x="170" y="122.5" width="13" height="19.5" rx="3.5"/></g>
+  <rect x="140" y="127.5" width="11" height="13.5" rx="2.6" fill="#f0984a"/>
+  <rect x="155.5" y="127.5" width="11" height="13.5" rx="2.6" fill="#f7d25e"/>
+  <rect x="171" y="127.5" width="11" height="13.5" rx="2.6" fill="#a9703f"/>
+  <g fill="#e8675b">
+    <path d="M140.7 122.5a4.8 4.2 0 0 1 9.6 0ZM156.2 122.5a4.8 4.2 0 0 1 9.6 0ZM171.7 122.5a4.8 4.2 0 0 1 9.6 0Z"/>
+    <circle cx="145.5" cy="117.8" r="1.5"/><circle cx="161" cy="117.8" r="1.5"/><circle cx="176.5" cy="117.8" r="1.5"/>
+  </g>
+
+  <!-- a row of small glasses of tea -->
+  <path d="M191.3 133h5.6l-.6 9h-4.4zM198.2 133h5.6l-.6 9h-4.4zM205.1 133h5.6l-.6 9h-4.4z" fill="#fff" opacity=".6"/>
+  <path d="M191.43 135h5.34l-.47 7h-4.4zM198.33 135h5.34l-.47 7h-4.4zM205.23 135h5.34l-.47 7h-4.4z" fill="#d79a5a"/>
+
+  <!-- a bunch of bananas hanging on one side -->
+  <path d="M83.5 90V100" stroke="#dfe8f0" stroke-width="1"/>
+  <path d="M83.5 99.5V104" stroke="#6b7a3a" stroke-width="2.2" stroke-linecap="round"/>
+  <g transform="translate(83.5 104)">
+    <g transform="rotate(26)"><path d="M-1.8 0Q-12 12-1.2 25.5L1.2 24.6Q-2 12 2 0Z" fill="#e7b93a"/><circle cy="25" r="1.1" fill="#8a6a2e"/></g>
+    <g transform="rotate(6)"><path d="M-1.8 0Q-12 12-1.2 25.5L1.2 24.6Q-2 12 2 0Z" fill="#f6cf45"/><circle cy="25" r="1.1" fill="#8a6a2e"/></g>
+    <g transform="rotate(-14)"><path d="M-1.8 0Q-12 12-1.2 25.5L1.2 24.6Q-2 12 2 0Z" fill="#fbdc62"/><circle cy="25" r="1.1" fill="#8a6a2e"/></g>
+    <circle r="2.6" fill="#7d8a3e"/>
+  </g>
+
+  <!-- strips of snack sachets hanging on the other -->
+  <path d="M195.75 90V102M206.25 90V102" stroke="#dfe8f0" stroke-width="1"/>
+  <path d="M192 101h7.5v5.8h-7.5zM202.5 114.2h7.5v5.8h-7.5z" fill="#ef6f5e"/>
+  <path d="M192 107.6h7.5v5.8h-7.5z" fill="#ffd36e"/>
+  <path d="M192 114.2h7.5v5.8h-7.5zM202.5 101h7.5v5.8h-7.5z" fill="#7fcaa5"/>
+  <path d="M192 120.8h7.5v5.8h-7.5z" fill="#f7a3bc"/>
+  <path d="M202.5 107.6h7.5v5.8h-7.5z" fill="#bba6ee"/>
+
+  <!-- the tin roof, sloping to the front, on two thin posts -->
+  <path d="M60 90V186M222 90V186" stroke="#35587c" stroke-width="3"/>
+  <path d="M76 56H206L226 88H56Z" fill="#8fb0c9"/>
+  <path d="M85.3 57L68.1 88M94.6 57L80.3 88M103.9 57L92.4 88M113.1 57L104.6 88M122.4 57L116.7 88M131.7 57L128.9 88M141 57V88M150.3 57L153.1 88M159.6 57L165.3 88M168.9 57L177.4 88M178.1 57L189.6 88M187.4 57L201.7 88M196.7 57L213.9 88" stroke="#7297b5" stroke-width="1.5"/>
+  <path d="M76 56H206L207.6 58.5H74.4Z" fill="#a9c6da"/>
+  <path d="M56 88H226V91q-3.04 2.4-6.07 0t-6.07 0t-6.07 0t-6.07 0t-6.07 0t-6.07 0t-6.07 0t-6.07 0t-6.07 0t-6.07 0t-6.07 0t-6.07 0t-6.07 0t-6.07 0t-6.07 0t-6.07 0t-6.07 0t-6.07 0t-6.07 0t-6.07 0t-6.07 0t-6.07 0t-6.07 0t-6.07 0t-6.07 0t-6.07 0t-6.07 0t-6.07 0Z" fill="#6f93b1"/>
+
+  <!-- steam from the kettle -->
+  <g fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round">
+    <path class="steam" d="M101 121q-3-4 0-7t0-7"/>
+    <path class="steam" style="animation-delay:-1.2s" d="M106.5 117q-2.5-3.5 0-6t0-6"/>
+  </g>
+
+  <!-- a wooden bench with two glasses of tea, steaming -->
+  <path d="M14.5 171L12.5 186M47.5 171L49.5 186" stroke="#8a6248" stroke-width="3" stroke-linecap="round"/>
+  <path d="M14 180H48" stroke="#8a6248" stroke-width="2"/>
+  <rect x="8" y="167" width="46" height="4.6" rx="1" fill="#c99a6a"/>
+  <path d="M20 156.5h7l-.8 10.5h-5.4zM34 156.5h7l-.8 10.5h-5.4z" fill="#fff" opacity=".6"/>
+  <path d="M20.19 159h6.62l-.61 8h-5.4zM34.19 159h6.62l-.61 8h-5.4z" fill="#d79a5a"/>
+  <g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round">
+    <path class="steam" style="animation-delay:-.6s" d="M23.5 152.5q-2-3 0-5t0-5"/>
+    <path class="steam" style="animation-delay:-1.8s" d="M37.5 152.5q-2-3 0-5t0-5"/>
+  </g>
+</svg>

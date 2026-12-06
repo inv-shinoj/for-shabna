@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="400" viewBox="0 0 240 200">
+  <title>A cheerful fresh-juice café at night: a giant glass of orange juice with a striped straw on the roof, a lime striped awning, fairy lights, and oranges, watermelon and grapes on the ledge of the glowing serving window</title>
+  <style>
+    .tw { animation: tw 2.2s ease-in-out infinite; }
+    .lit { animation: lit 3s ease-in-out infinite alternate; }
+    .straw { transform-box: fill-box; transform-origin: 0% 100%; animation: sway 3.4s ease-in-out infinite alternate; }
+    @keyframes tw { 50% { opacity: .35; } }
+    @keyframes lit { from { opacity: .6; } to { opacity: 1; } }
+    @keyframes sway { from { transform: rotate(-2deg); } to { transform: rotate(1.5deg); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <radialGradient id="glow"><stop offset="0" stop-color="#ffe9b0" stop-opacity=".55"/><stop offset="1" stop-color="#ffe9b0" stop-opacity="0"/></radialGradient>
+    <radialGradient id="sg"><stop offset="0" stop-color="#ffc56e" stop-opacity=".75"/><stop offset="1" stop-color="#ffc56e" stop-opacity="0"/></radialGradient>
+  </defs>
+
+  <ellipse cx="120" cy="126" rx="120" ry="74" fill="url(#glow)"/>
+  <ellipse cx="124" cy="190" rx="108" ry="7" fill="#1b1638" opacity=".3"/>
+  <ellipse class="lit" cx="120" cy="42" rx="50" ry="36" fill="url(#sg)"/>
+
+  <!-- the café -->
+  <rect x="36" y="83" width="168" height="103" fill="#1b1638" opacity=".2" transform="translate(5 4)"/>
+  <rect x="36" y="83" width="168" height="103" fill="#d98b66"/>
+  <rect x="36" y="176" width="168" height="10" fill="#b56a58"/>
+  <path d="M30 75H210V87H30Z" fill="#8a4d52"/>
+  <path d="M30 75H210V78H30Z" fill="#a26569"/>
+
+  <!-- the sign on the roof: one giant glass of orange juice, with a straw and a slice of orange -->
+  <rect x="101" y="70" width="38" height="5" rx="1.5" fill="#6e3848"/>
+  <path d="M95 21H145L137.7 65.5Q137 70 132.5 70H107.5Q103 70 102.3 65.5Z" fill="#fff6df" opacity=".9"/>
+  <g class="straw">
+    <path d="M116 62L144 12L152.5 10" fill="none" stroke="#f47fa4" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M116 62L144 12L152.5 10" fill="none" stroke="#fff" stroke-width="4.6" stroke-linejoin="round" stroke-dasharray="3.2 4.2"/>
+  </g>
+  <path d="M99.7 30H140.3L135 63Q134.5 66.6 131.4 66.6H108.6Q105.5 66.6 105 63Z" fill="#ffb347"/>
+  <path d="M99.7 30H140.3L139.4 35.5H100.6Z" fill="#ffd98a"/>
+  <path d="M105.6 40.5L108.5 59.5" stroke="#fff" stroke-opacity=".5" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="97" cy="22" r="10" fill="#f28c28"/>
+  <circle cx="97" cy="22" r="8" fill="#ffe6a8"/>
+  <circle cx="97" cy="22" r="6.9" fill="#ffb347"/>
+  <path d="M90.1 22H103.9M93.55 16L100.45 28M100.45 16L93.55 28" stroke="#ffe6a8" stroke-width="1.3"/>
+
+  <!-- fairy lights in fruit colours under the roof -->
+  <path d="M32 87Q61.3 99 90.7 87Q120 99 149.3 87Q178.7 99 208 87" fill="none" stroke="#5c2f3c" stroke-width="1.2"/>
+  <g fill="#ffc25a"><circle cx="46.7" cy="92.9" r="2.4"/><circle class="tw" cx="134.7" cy="92.9" r="2.4" style="animation-delay:-1.6s"/></g>
+  <g fill="#ffa3b5"><circle class="tw" cx="61.3" cy="94.4" r="2.4" style="animation-delay:-.5s"/><circle cx="164" cy="92.9" r="2.4"/></g>
+  <g fill="#c9ee6e"><circle cx="76" cy="92.9" r="2.4"/><circle class="tw" cx="178.7" cy="94.4" r="2.4" style="animation-delay:-.8s"/></g>
+  <g fill="#c4a1f2"><circle class="tw" cx="105.3" cy="92.9" r="2.4" style="animation-delay:-1.1s"/><circle cx="193.3" cy="92.9" r="2.4"/></g>
+  <g fill="#ffe680"><circle cx="120" cy="94.4" r="2.4"/></g>
+
+  <!-- the serving window, glowing: a shelf of glasses and a blender inside -->
+  <rect x="56" y="120" width="128" height="45" rx="3" fill="#ffe08a"/>
+  <g fill="#b9743f" opacity=".5">
+    <rect x="62" y="138.5" width="52" height="2.2"/>
+    <path d="M64.5 128.5h7l-1 10h-5ZM74.5 128.5h7l-1 10h-5ZM84.5 128.5h7l-1 10h-5ZM94.5 128.5h7l-1 10h-5ZM104.5 128.5h7l-1 10h-5Z"/>
+    <path d="M159 134H175L172.8 153H161.2ZM161.5 130.5H172.5V134H161.5ZM165 128.5H169V131H165ZM160 154H174L176 165H158Z"/>
+  </g>
+  <path d="M174.7 137Q180.8 137 180 143Q179.2 148 173.6 148.5" fill="none" stroke="#b9743f" stroke-opacity=".5" stroke-width="2"/>
+
+  <!-- lime and white striped awning -->
+  <path d="M42 104H198V119H42Z" fill="#f8fde9"/>
+  <path d="M42 104H55V119H42ZM68 104H81V119H68ZM94 104H107V119H94ZM120 104H133V119H120ZM146 104H159V119H146ZM172 104H185V119H172Z" fill="#addb55"/>
+  <path d="M42 119a6.5 6.5 0 0 0 13 0a6.5 6.5 0 0 0 13 0a6.5 6.5 0 0 0 13 0a6.5 6.5 0 0 0 13 0a6.5 6.5 0 0 0 13 0a6.5 6.5 0 0 0 13 0a6.5 6.5 0 0 0 13 0a6.5 6.5 0 0 0 13 0a6.5 6.5 0 0 0 13 0a6.5 6.5 0 0 0 13 0a6.5 6.5 0 0 0 13 0a6.5 6.5 0 0 0 13 0Z" fill="#addb55"/>
+  <path d="M40 102H200V106H40Z" fill="#73a53a"/>
+
+  <!-- the ledge, with fruit on display: oranges, half a watermelon, grapes -->
+  <rect x="52" y="165" width="136" height="5" rx="1.5" fill="#8a4d52"/>
+  <g fill="#f48c30"><circle cx="66" cy="159.5" r="5.5"/><circle cx="89" cy="159.5" r="5.5"/></g>
+  <g fill="#ff9f45"><circle cx="77.5" cy="159.5" r="5.5"/><circle cx="100.5" cy="159.5" r="5.5"/><circle cx="83.2" cy="150" r="5.5"/></g>
+  <path d="M83.4 144.6q3-3.6 6.2-1.6q-3 3.4-6.2 1.6Z" fill="#73a53a"/>
+  <g transform="rotate(-8 122 159)">
+    <path d="M109 152a13 13 0 0 0 26 0Z" fill="#4f9a5c"/>
+    <path d="M111 152a11 11 0 0 0 22 0Z" fill="#e6f5c9"/>
+    <path d="M112.2 152a9.8 9.8 0 0 0 19.6 0Z" fill="#ff6f7d"/>
+    <g fill="#5a2a3a"><ellipse cx="117" cy="155" rx=".9" ry="1.3"/><ellipse cx="122" cy="157.5" rx=".9" ry="1.3"/><ellipse cx="127" cy="155" rx=".9" ry="1.3"/></g>
+  </g>
+  <path d="M141.8 155.4Q140.8 151.8 137.6 151.2" fill="none" stroke="#73a53a" stroke-width="1.4" stroke-linecap="round"/>
+  <g fill="#8f6cc8">
+    <circle cx="146.2" cy="152.9" r="2.8"/><circle cx="143.4" cy="157.5" r="2.8"/><circle cx="140.6" cy="162.2" r="2.8"/><circle cx="151.6" cy="162.2" r="2.8"/><circle cx="156.5" cy="162.6" r="2.4"/>
+  </g>
+  <g fill="#a98be0"><circle cx="148.9" cy="157.5" r="2.8"/><circle cx="153.7" cy="158.6" r="2.5"/><circle cx="146.1" cy="162.2" r="2.8"/></g>
+
+  <!-- a leafy plant in a pot -->
+  <g fill="#4f9a72">
+    <path d="M30 173Q22 157 10 168Q21 164 30 173Z"/><path d="M30 173Q25 157 32 143Q36 158 30 173Z"/><path d="M30 173Q38 165 48 171Q38 158 30 173Z"/>
+  </g>
+  <g fill="#6fbf8f"><path d="M30 173Q18 163 18 149Q27 159 30 173Z"/><path d="M30 173Q33 159 44 151Q42 164 30 173Z"/></g>
+  <path d="M21 186L23.5 172H36.5L39 186Z" fill="#f0dcc6"/>
+
+  <!-- a crate of oranges by the wall -->
+  <g fill="#f48c30"><circle cx="212" cy="169.5" r="4.8"/><circle cx="224" cy="169.5" r="4.8"/></g>
+  <circle cx="218" cy="167" r="4.8" fill="#ff9f45"/>
+  <rect x="207" y="171" width="22" height="15" rx="1" fill="#e2b77c"/>
+  <path d="M207 176H229M207 181H229" stroke="#b9834f" stroke-width="1.2"/>
+</svg>

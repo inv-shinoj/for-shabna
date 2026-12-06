@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <title>A heart</title>
+  <path d="M50 80C26 64 16 50 18 38C20 26 34 22 42 30C45 33 48 36 50 40C52 36 55 33 58 30C66 22 80 26 82 38C84 50 74 64 50 80Z" fill="#f58ea3"/>
+  <path d="M30 36C31 32 35 30 38 31" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+</svg>
